@@ -186,3 +186,7 @@ terraform/main.tf           bucket, role, function, trigger, DLQ, alarms
 terraform/variables.tf      every knob, with why it is set where it is
 terraform/outputs.tf        the commands to drop a file and read the result
 ```
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Free to use, change and share for noncommercial purposes; commercial use needs separate permission from the author.
